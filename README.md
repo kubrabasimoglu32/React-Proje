@@ -1,75 +1,87 @@
-# React + TypeScript + Vite
+React + TypeScript Learning Project
+A hands-on web application project developed to learn modern frontend development, understand core React concepts, and practice building with TypeScript and Vite.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+🎯 Purpose of the Project
+The primary purpose of this project is to learn the fundamentals of React through practical application. It covers core topics such as:
 
-Currently, two official plugins are available:
+Component-based architecture and modular UI development
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+State management and passing data with props
 
-## React Compiler
+Using React hooks effectively
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+Type safety and interface definitions with TypeScript
 
-Note: This will impact Vite dev & build performances.
+Fast developer tooling and bundling with Vite
 
-## Expanding the ESLint configuration
+🛠️ Tech Stack
+React: UI library and component-based structure
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+TypeScript: Static type checking and code reliability
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+Vite: Fast development server and build tool
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+ESLint: Code formatting and quality assurance
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+🚀 Getting Started
+To run the project locally:
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+Clone the repository:
+git clone https://github.com/kubrabasimoglu32/React-Proje.git
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+Navigate to the project directory:
+cd React-Proje
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+Install dependencies:
+npm install
+
+Start the development server:
+npm run dev
+
+👩‍💻 Author
+Kübra Başımoğlu
+
+----------------------------------------------------------------------------------------------------------------------------------------------------------
+
+React + TypeScript Öğrenim Projesi
+Modern web geliştirme pratiklerini deneyimlemek, React kütüphanesinin temellerini öğrenmek ve TypeScript ile Vite kullanarak uygulama geliştirmek amacıyla hazırlanmış bir eğitim projesidir.
+
+🎯 Projenin Amacı
+Bu projenin temel amacı, React geliştirme ekosistemini uygulamalı olarak öğrenmektir. Proje kapsamında aşağıdaki temel konular ele alınmaktadır:
+
+Bileşen tabanlı (component-based) modüler arayüz mimarisi
+
+State (durum) yönetimi ve props kullanımı
+
+Temel React hook yapılarının uygulanması
+
+TypeScript ile tip güvenliği (type safety) ve arayüz (interface) tanımları
+
+Vite ile hızlı derleme ve yerel geliştirme iş akışları
+
+🛠️ Kullanılan Teknolojiler
+React: Kullanıcı arayüzü ve bileşen mimarisi
+
+TypeScript: Güçlü tiplendirme ve kod güvenilirliği
+
+Vite: Hızlı geliştirme ortamı ve derleme (build) aracı
+
+ESLint: Kod standartları ve kalite denetimi
+
+🚀 Kurulum ve Çalıştırma
+Projeyi yerel ortamınızda ayağa kaldırmak için:
+
+Depoyu klonlayın:
+git clone https://github.com/kubrabasimoglu32/React-Proje.git
+
+Proje dizinine girin:
+cd React-Proje
+
+Gerekli bağımlılıkları yükleyin:
+npm install
+
+Geliştirici sunucusunu başlatın:
+npm run dev
+
+👩‍💻 Geliştirici
+Kübra Başımoğlu
